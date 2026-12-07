@@ -34,7 +34,7 @@ body {
 
 /* default navigation */
     nav button {
-      background-color: #FF3E60;
+      background-color: #880d1e;
       color: white;
       border: none;
       padding: 10px 20px;
@@ -47,12 +47,12 @@ body {
 
 /* navigation button hover style */
     nav button:hover {
-      background-color: #AD56C4;
+      background-color: #dd2d4a;
     }
 
 /* active page button */
     nav button.active {
-      background-color: #8DA1FF;
+      background-color: #cbeef3;
     }
 
 div {
