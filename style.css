@@ -19,7 +19,7 @@ body {
 /*==========navigation============== */
 
     nav {
-      background-color: #95E082;
+      background-color: #cbeef3;
       padding: 10px 0;
      /*flexible box layout see: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout */
       display: flex;
@@ -52,7 +52,7 @@ body {
 
 /* active page button */
     nav button.active {
-      background-color: #cbeef3;
+      background-color: #f26a8d;
     }
 
 div {
