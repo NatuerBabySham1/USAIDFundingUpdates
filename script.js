@@ -1,8 +1,8 @@
-  const buttons = document.querySelectorAll("nav button");
+const buttons = document.querySelectorAll("nav button");
     const pages = document.querySelectorAll(".page");
 
     buttons.forEach(button => {
-      button.addEventListener("click", () => {
+    button.addEventListener("click", () => {
         const targetPage = button.dataset.page;
 
         // Update active button
@@ -11,7 +11,7 @@
 
         // Show the selected "page"
         pages.forEach(page => {
-          page.classList.toggle("active", page.id === targetPage);
+        page.classList.toggle("active", page.id === targetPage);
         });
-      });
+    });
     });

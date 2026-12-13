@@ -3,56 +3,59 @@ Nature Baby Sham
 Shamara Smith, November 27,2026
 
 */
-
+h1 {
+    text-align: center;  
+    font-size: 48px;
+}
 body {
 
  /* see https://developer.mozilla.org/en-US/docs/Web/CSS/font for more about fonts */
  /* also https://fonts.google.com for additional fonts */
 
-      font-family: Arial, sans-serif;
-      background-color: #FF8DA1;
-      text-align: center;
-      margin: 0;
-      padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FF8DA1;
+    text-align: center;
+    margin: 0;
+    padding: 0;
     }
 
 /*==========navigation============== */
 
     nav {
-      background-color: #cbeef3;
-      padding: 10px 0;
+    background-color: #cbeef3;
+    padding: 10px 0;
      /*flexible box layout see: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout */
-      display: flex;
+    display: flex;
      /* align items along the main axis of a flex container */
      /* see https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content */
-      justify-content: center;
+    justify-content: center;
 
      /*define the spacing between rows and columns in layout models */
-     /* see https://developer.mozilla.org/en-US/docs/Web/CSS/gap*/
-      gap: 10px;
+    /* see https://developer.mozilla.org/en-US/docs/Web/CSS/gap*/
+    gap: 10px;
     }
 
 /* default navigation */
     nav button {
-      background-color: #880d1e;
-      color: white;
-      border: none;
-      padding: 10px 20px;
-      cursor: pointer;
-      font-size: 16px;
+    background-color: #880d1e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
         
-     /* see https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius*/
-      border-radius: 5px;
+    /* see https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius*/
+    border-radius: 5px;
     }
 
 /* navigation button hover style */
     nav button:hover {
-      background-color: #dd2d4a;
+    background-color: #dd2d4a;
     }
 
 /* active page button */
     nav button.active {
-      background-color: #f26a8d;
+    background-color: #f26a8d;
     }
 
 div {
@@ -61,10 +64,20 @@ div {
 
 /*==========content============== */
     .page {
-      display: none;
-      padding: 40px;
+    display: none;
+    padding: 40px;
     }
 
     .page.active {
-      display: block;
+    display: block;
     }
+
+    .feature-image {
+    display: block;
+    width: 80%;
+    max-width: 550px;
+    height: 300px;
+    object-fit: contain;
+    margin: 20px auto 30px;
+    border-radius: 8px;
+}
